@@ -11,40 +11,40 @@ Search, sort and filter all ranked repos on the website (updated weekly).
 The top repos are shown below. For the full list with search and filters, see the **[website](https://jounw.github.io/lfarc/)**.
 
 <!-- LFARC:START -->
-_As of 2026-12-07 · score v8 · based on commits in the last 90 days · top 30 after filtering a candidate pool of 2000_
+_As of 2026-12-14 · score v8 · based on commits in the last 90 days · top 30 after filtering a candidate pool of 2000_
 
 | # | Repo | Score | ★ | Effective contributors | Top contributor share | Outsider PR acceptance | Language |
 |--:|---|--:|--:|--:|--:|--:|---|
-| 1 | [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | 89.6 | 38,877 | 1.0 | 100% | 50% | Python |
-| 2 | [frida/frida](https://github.com/frida/frida) | 82.7 | 23,178 | 1.0 | 99% | 77% | Meson |
-| 3 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | 82.5 | 75,541 | 1.0 | 100% | 42% | JavaScript |
-| 4 | [Akryum/vue-virtual-scroller](https://github.com/Akryum/vue-virtual-scroller) | 80.3 | 10,790 | 1.0 | 100% | 53% | TypeScript |
-| 5 | [concord-net/FlClash](https://github.com/concord-net/FlClash) | 80.2 | 67,838 | 1.0 | 100% | ? | Dart |
-| 6 | [nwjs/nw.js](https://github.com/nwjs/nw.js) | 80.1 | 41,141 | 1.0 | 100% | 42% | JavaScript |
-| 7 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 80.1 | 58,606 | 1.0 | 100% | 23% | Kotlin |
-| 8 | [mikf/gallery-dl](https://github.com/mikf/gallery-dl) | 79.3 | 20,782 | 1.0 | 100% | 59% | Python |
-| 9 | [valeriansaliou/sonic](https://github.com/valeriansaliou/sonic) | 77.9 | 21,397 | 1.1 | 93% | 74% | Rust |
-| 10 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 77.8 | 91,570 | 1.1 | 95% | ? | TypeScript |
-| 11 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 76.9 | 34,501 | 1.1 | 96% | 34% | C |
-| 12 | [beefproject/beef](https://github.com/beefproject/beef) | 76.4 | 11,116 | 1.0 | 100% | 36% | JavaScript |
-| 13 | [conwnet/github1s](https://github.com/conwnet/github1s) | 76.1 | 23,305 | 1.0 | 100% | 20% | TypeScript |
-| 14 | [astrid-runtime/astrid](https://github.com/astrid-runtime/astrid) | 76.0 | 10,298 | 1.1 | 96% | 100% | Rust |
-| 15 | [newsnext/newsnow](https://github.com/newsnext/newsnow) | 75.5 | 22,682 | 1.0 | 100% | 35% | TypeScript |
-| 16 | [lyswhut/lx-music-mobile](https://github.com/lyswhut/lx-music-mobile) | 75.2 | 19,906 | 1.0 | 100% | 46% | TypeScript |
-| 17 | [exelban/stats](https://github.com/exelban/stats) | 75.1 | 43,872 | 1.0 | 99% | 51% | Swift |
-| 18 | [gorhill/uBlock](https://github.com/gorhill/uBlock) | 74.9 | 70,012 | 1.0 | 99% | 73% | JavaScript |
-| 19 | [colinhacks/zod](https://github.com/colinhacks/zod) | 74.7 | 44,644 | 1.1 | 97% | 40% | TypeScript |
-| 20 | [PRQL/prql](https://github.com/PRQL/prql) | 74.7 | 10,954 | 1.2 | 92% | ? | Rust |
-| 21 | [camel-ai/owl](https://github.com/camel-ai/owl) | 74.6 | 20,200 | 1.0 | 100% | 63% | Python |
-| 22 | [tporadowski/redis](https://github.com/tporadowski/redis) | 74.5 | 10,292 | 1.0 | 100% | 67% | C |
-| 23 | [mosra/magnum](https://github.com/mosra/magnum) | 74.2 | 5,240 | 1.0 | 99% | 31% | C++ |
-| 24 | [akkadotnet/akka.net](https://github.com/akkadotnet/akka.net) | 74.1 | 5,092 | 1.1 | 97% | 57% | C# |
-| 25 | [Caldis/Mos](https://github.com/Caldis/Mos) | 73.9 | 22,086 | 1.1 | 96% | 69% | Swift |
-| 26 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | 73.7 | 22,840 | 1.0 | 100% | 24% | C# |
-| 27 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 73.6 | 69,715 | 1.0 | 99% | 13% | HTML |
-| 28 | [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | 73.4 | 40,655 | 1.0 | 99% | 14% | Go |
-| 29 | [gogs/gogs](https://github.com/gogs/gogs) | 73.0 | 48,031 | 1.0 | 98% | 22% | Go |
-| 30 | [asLody/VirtualApp](https://github.com/asLody/VirtualApp) | 73.0 | 11,155 | 1.0 | 100% | 72% | Java |
+| 1 | [frida/frida](https://github.com/frida/frida) | 82.7 | 23,245 | 1.0 | 99% | 77% | Meson |
+| 2 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | 82.5 | 75,764 | 1.0 | 100% | 42% | JavaScript |
+| 3 | [Akryum/vue-virtual-scroller](https://github.com/Akryum/vue-virtual-scroller) | 80.3 | 10,790 | 1.0 | 100% | 53% | TypeScript |
+| 4 | [nwjs/nw.js](https://github.com/nwjs/nw.js) | 80.1 | 41,140 | 1.0 | 100% | 42% | JavaScript |
+| 5 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 80.1 | 59,052 | 1.0 | 100% | 23% | Kotlin |
+| 6 | [concord-net/FlClash](https://github.com/concord-net/FlClash) | 79.9 | 69,316 | 1.0 | 100% | ? | Dart |
+| 7 | [mikf/gallery-dl](https://github.com/mikf/gallery-dl) | 79.4 | 20,882 | 1.0 | 100% | 59% | Python |
+| 8 | [colinhacks/zod](https://github.com/colinhacks/zod) | 78.1 | 44,614 | 1.0 | 100% | 41% | TypeScript |
+| 9 | [valeriansaliou/sonic](https://github.com/valeriansaliou/sonic) | 77.9 | 21,404 | 1.1 | 93% | 74% | Rust |
+| 10 | [Caldis/Mos](https://github.com/Caldis/Mos) | 77.0 | 22,134 | 1.0 | 98% | 69% | Swift |
+| 11 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 76.9 | 34,561 | 1.1 | 96% | 34% | C |
+| 12 | [AppIntro/AppIntro](https://github.com/AppIntro/AppIntro) | 76.7 | 10,564 | 1.0 | 100% | 85% | Kotlin |
+| 13 | [beefproject/beef](https://github.com/beefproject/beef) | 76.5 | 11,126 | 1.0 | 100% | 36% | JavaScript |
+| 14 | [conwnet/github1s](https://github.com/conwnet/github1s) | 76.1 | 23,315 | 1.0 | 100% | 20% | TypeScript |
+| 15 | [astrid-runtime/astrid](https://github.com/astrid-runtime/astrid) | 76.0 | 10,303 | 1.1 | 96% | 100% | Rust |
+| 16 | [hapijs/joi](https://github.com/hapijs/joi) | 75.8 | 21,163 | 1.0 | 100% | 75% | JavaScript |
+| 17 | [exelban/stats](https://github.com/exelban/stats) | 75.6 | 44,007 | 1.0 | 99% | 51% | Swift |
+| 18 | [newsnext/newsnow](https://github.com/newsnext/newsnow) | 75.5 | 22,729 | 1.0 | 100% | 35% | TypeScript |
+| 19 | [lyswhut/lx-music-mobile](https://github.com/lyswhut/lx-music-mobile) | 75.2 | 20,146 | 1.0 | 100% | 46% | TypeScript |
+| 20 | [gorhill/uBlock](https://github.com/gorhill/uBlock) | 74.9 | 70,225 | 1.0 | 98% | 72% | JavaScript |
+| 21 | [cefsharp/CefSharp](https://github.com/cefsharp/CefSharp) | 74.9 | 10,268 | 1.1 | 95% | 72% | C# |
+| 22 | [camel-ai/owl](https://github.com/camel-ai/owl) | 74.6 | 20,201 | 1.0 | 100% | 63% | Python |
+| 23 | [tporadowski/redis](https://github.com/tporadowski/redis) | 74.5 | 10,290 | 1.0 | 100% | 67% | C |
+| 24 | [mosra/magnum](https://github.com/mosra/magnum) | 74.2 | 5,239 | 1.0 | 100% | 31% | C++ |
+| 25 | [akkadotnet/akka.net](https://github.com/akkadotnet/akka.net) | 74.1 | 5,093 | 1.1 | 95% | 47% | C# |
+| 26 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 73.9 | 69,874 | 1.0 | 98% | 13% | HTML |
+| 27 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | 73.8 | 22,990 | 1.0 | 100% | 24% | C# |
+| 28 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 73.6 | 126,341 | 1.2 | 91% | 25% | Rust |
+| 29 | [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | 73.3 | 40,904 | 1.0 | 100% | 14% | Go |
+| 30 | [gogs/gogs](https://github.com/gogs/gogs) | 73.0 | 48,048 | 1.0 | 98% | 22% | Go |
 
 Effective contributors is based on the commit distribution (one person doing everything is ~1). See the Scoring section below for the score and filters. These are heuristics and can be wrong; treat as a guide.
 <!-- LFARC:END -->
